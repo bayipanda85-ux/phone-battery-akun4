@@ -12,7 +12,7 @@ One deadpan line from a phone battery at 3%, delivering its verdict on its owner
 node main.ts
 ```
 
-Writes the entry (96 characters) to `/output/entry.txt`. Requires Node 22.18 or later; no dependencies, no network.
+Writes the entry (90 characters) to `/output/entry.txt`. Requires Node 22.18 or later; no dependencies, no network.
 
 ---
 
