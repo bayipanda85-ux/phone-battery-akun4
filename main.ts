@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
-const ENTRY = "At 3%, I'm dying so you can check if your ex viewed your story \u2014 a choice you also made at 100%.";
+const ENTRY = "At 3%, I'm dying for the same reason I did at 100%: checking if your ex viewed your story.";
 const MAX_CHARS = 200;
 const OUTPUT_PATH = process.env.ENTRY_OUTPUT ?? "/output/entry.txt";
 
